@@ -1,0 +1,261 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: aliceblue;
+}
+nav
+{
+    background-color: rgb(249, 31, 31);
+    color:white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 8%;
+    
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+nav ul a{
+    font-size: large;
+    color: whitesmoke;
+    text-decoration: none;
+    font-weight: 600;
+}
+nav ul li a:hover{
+    color: green;
+}
+.home
+{
+    height: 600px;
+   background-image: url(https://static.vecteezy.com/system/resources/thumbnails/051/372/045/small/joyful-santa-claus-with-white-beard-and-red-suit-holds-bag-filled-with-christmas-gifts-surrounded-by-snowy-background-evoking-festive-spirit-photo.jpeg);
+background-size: cover;
+background-position: center;
+display: flex;
+align-items: center;
+color: rgb(167, 3, 3);
+}
+.content h1{
+    margin-left: 18px;
+    font-size: 55px;
+    font-weight: bold;
+    color: rgb(176, 8, 8);
+    margin-bottom: 15px;
+}
+.content h2{
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+.content p{
+    margin-left: 20px;
+    font-size: 20px;
+    margin-bottom: 30px;
+    line-height: 2.2rem;
+}
+.button1{
+    background-color: rgb(218, 7, 7);
+    color: aliceblue;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 20px;
+margin-left: 35px;
+}
+.about
+{
+    padding: 60px 10%;
+    text-align: center;
+   
+}
+.about p{
+    text-align: center;
+    font-size: large;
+    line-height: 2.2rem;
+}
+.about h1,
+.events h1,
+.contact h1{
+    color:rgb(23, 3, 123);
+    margin-bottom: 20px;
+
+}
+.events
+{
+background-image: url(https://s3.envato.com/files/210210852/Preview%20Image.jpg);
+padding: 60px 8%;
+text-align: center;
+}
+.cards
+{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 35px;
+}
+.card {
+    background-color: white;
+    padding: 35px 20px;
+    width: 30%;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #ccc;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card h2 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #166534;
+    margin-bottom: 10px;
+}
+
+.contact {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #97efff;
+    line-height: 2;
+}
+.contact p{
+    font-size: larger;
+    line-height: 2.2rem;
+font-weight: bold;
+color: rgb(3, 138, 48);
+}
+
+footer {
+    background-color: #064e3b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .content h1 {
+        font-size: 35px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+    }
+}
+.snowfall {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 999;
+}
+
+.snowfall span {
+    position: absolute;
+    top: -20px;
+    color: white;
+    font-size: 20px;
+    animation: snow 8s linear infinite;
+}
+
+.snowfall span:nth-child(1) {
+    left: 5%;
+    animation-delay: 0s;
+}
+
+.snowfall span:nth-child(2) {
+    left: 15%;
+    animation-delay: 2s;
+}
+
+.snowfall span:nth-child(3) {
+    left: 25%;
+    animation-delay: 4s;
+}
+
+.snowfall span:nth-child(4) {
+    left: 35%;
+    animation-delay: 1s;
+}
+
+.snowfall span:nth-child(5) {
+    left: 45%;
+    animation-delay: 3s;
+}
+
+.snowfall span:nth-child(6) {
+    left: 55%;
+    animation-delay: 5s;
+}
+
+.snowfall span:nth-child(7) {
+    left: 65%;
+    animation-delay: 2s;
+}
+
+.snowfall span:nth-child(8) {
+    left: 75%;
+    animation-delay: 4s;
+}
+
+.snowfall span:nth-child(9) {
+    left: 85%;
+    animation-delay: 1s;
+}
+
+.snowfall span:nth-child(10) {
+    left: 95%;
+    animation-delay: 3s;
+}
+
+.snowfall span:nth-child(11) {
+    left: 40%;
+    animation-delay: 6s;
+}
+
+.snowfall span:nth-child(12) {
+    left: 80%;
+    animation-delay: 5s;
+}
+
+@keyframes snow {
+    0% {
+        transform: translateY(-20px) rotate(0deg);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0.7;
+    }
+}
